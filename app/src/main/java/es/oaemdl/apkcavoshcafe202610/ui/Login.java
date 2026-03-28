@@ -12,7 +12,11 @@ import androidx.navigation.Navigation;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.Button;
+import android.widget.ImageView;
+import android.widget.Toast;
 
+import es.oaemdl.apkcavoshcafe202610.R;
 import es.oaemdl.apkcavoshcafe202610.databinding.FragmentLoginBinding;
 
 public class Login extends Fragment {
@@ -36,10 +40,27 @@ public class Login extends Fragment {
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
+
         context = getContext();
-        navController = Navigation.findNavController( view );
+        navController = Navigation.findNavController(view);
+
+        // 🔘 Botones
+        Button btnIniciar = view.findViewById(R.id.btnIniciar);
+        ImageView btnGoogle = view.findViewById(R.id.ivGooglePlus);
+        ImageView btnFacebook = view.findViewById(R.id.ivFacebook);
 
 
+        btnIniciar.setOnClickListener(v ->
+                Toast.makeText(context, "Login normal", Toast.LENGTH_SHORT).show()
+        );
+
+        btnGoogle.setOnClickListener(v ->
+                Toast.makeText(context, "Login con Google", Toast.LENGTH_SHORT).show()
+        );
+
+        btnFacebook.setOnClickListener(v ->
+                Toast.makeText(context, "Login con Facebook", Toast.LENGTH_SHORT).show()
+        );
     }
 
 }

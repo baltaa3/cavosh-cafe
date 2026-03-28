@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1030104794075",
+    "firebase_url": "https://cavosh-default-rtdb.firebaseio.com",
+    "project_id": "cavosh",
+    "storage_bucket": "cavosh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1030104794075:android:8af38e606a2aea64ecddfe",
+        "android_client_info": {
+          "package_name": "es.oaemdl.apkcavoshcafe202610"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1030104794075-44ccqn13cesoiufdd20g2tvstpgcs4t9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "es.oaemdl.apkcavoshcafe202610",
+            "certificate_hash": "87ac2184fffdd793b4e01ff355345c47c29e7671"
+          }
+        },
+        {
+          "client_id": "1030104794075-jd3rufo5iiiaean9ut52fab8cdqe9j9f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFL2aAjbAgCjRQyWGITpdTa2qmeRUO2nw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1030104794075-jd3rufo5iiiaean9ut52fab8cdqe9j9f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
